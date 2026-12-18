@@ -9,6 +9,8 @@
   <a href="LICENSE"><img src="docs/readme/license.svg" alt="MIT"></a>
 </p>
 
+<p align="center"><a href="#start">Start</a> · <a href="#bedienung">Bedienung</a> · <a href="index.html">Quellcode</a></p>
+
 Ein interaktiver Weltatlas im Browser. Wechsle zwischen vier Kartenprojektionen und vergleiche, wie sich Form und Fläche der Kontinente verändern.
 
 ## Start
