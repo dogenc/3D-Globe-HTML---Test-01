@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="28" viewBox="0 0 122 28" role="img" aria-label="D3.js 7.8.5">
+<title>D3.js 7.8.5</title>
+<rect width="122" height="28" rx="4" fill="#132336"/><path fill="#60d8fc" d="M70 0H118q4 0 4 4v20q0 4-4 4H70Z"/>
+<g transform="translate(7 7) scale(.7)" fill="none" stroke="#60d8fc" color="#60d8fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle r="9" cx="10" cy="10"/><ellipse cx="10" cy="10" rx="4" ry="9"/><path d="M1 10h18"/></g>
+<g font-family="DejaVu Sans Mono,monospace" font-size="11" font-weight="bold" text-anchor="middle"><text x="46" y="18" fill="#f3f8ff">D3.js</text><text x="96" y="18" fill="#091624">7.8.5</text></g></svg>
